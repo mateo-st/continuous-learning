@@ -1,2 +1,7 @@
 # continuous-learning
-Courses, tutorials and hands-on notes for education in AI, quantum and software.
+
+This repository contains course notes, tutorials, and research for personal, professional, and academic learning in the following areas:
+
+- `ml-ai/`
+- `quantum/`
+- `software/`
